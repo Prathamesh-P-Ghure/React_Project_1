@@ -1,0 +1,12 @@
+.main_div{
+  box-shadow: 2px 4px 2px 4px black;
+  border: 2px solid black;
+  padding: 2%;
+  text-align: center;
+  display: grid;
+}
+.main_div:hover{
+  background-color: yellow;
+  /* color: red; */
+  cursor: pointer;
+}
