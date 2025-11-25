@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Prathamesh-P-Ghure/React_Project_1/static/css/main.6cd681ce.css",
+    "main.js": "/Prathamesh-P-Ghure/React_Project_1/static/js/main.9d81f92c.js",
+    "static/js/453.9799b89c.chunk.js": "/Prathamesh-P-Ghure/React_Project_1/static/js/453.9799b89c.chunk.js",
+    "index.html": "/Prathamesh-P-Ghure/React_Project_1/index.html",
+    "main.6cd681ce.css.map": "/Prathamesh-P-Ghure/React_Project_1/static/css/main.6cd681ce.css.map",
+    "main.9d81f92c.js.map": "/Prathamesh-P-Ghure/React_Project_1/static/js/main.9d81f92c.js.map",
+    "453.9799b89c.chunk.js.map": "/Prathamesh-P-Ghure/React_Project_1/static/js/453.9799b89c.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6cd681ce.css",
+    "static/js/main.9d81f92c.js"
+  ]
+}
